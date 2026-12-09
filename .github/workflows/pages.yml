@@ -6,6 +6,7 @@ on:
     types: [completed]
     branches: [main]
 permissions:
+  actions: read
   contents: read
 concurrency:
   group: pages
@@ -18,7 +19,7 @@ jobs:
       github.event.workflow_run.event == 'push' &&
       github.event.workflow_run.head_repository.full_name == github.repository)
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -31,6 +32,40 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+      - name: Locate the successful main CI run
+        id: ci
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TRIGGER_RUN: ${{ github.event.workflow_run.id }}
+        run: |
+          run_id="$TRIGGER_RUN"
+          if [[ -z "$run_id" ]]; then
+            run_id=$(gh api \
+              "repos/$GITHUB_REPOSITORY/actions/workflows/ci.yml/runs?branch=main&event=push&status=success&head_sha=$GITHUB_SHA" \
+              --jq '.workflow_runs[0].id // empty')
+          fi
+          [[ "$run_id" =~ ^[0-9]+$ ]]
+          echo "run-id=$run_id" >> "$GITHUB_OUTPUT"
+        shell: bash
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          name: verification-reports
+          path: quality-input/verification
+          run-id: ${{ steps.ci.outputs.run-id }}
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          name: mutation-report
+          path: quality-input/mutation
+          run-id: ${{ steps.ci.outputs.run-id }}
+          github-token: ${{ github.token }}
+      - name: Render badges from verified measurements
+        env:
+          CI_RUN_ID: ${{ steps.ci.outputs.run-id }}
+        run: >-
+          node scripts/quality-badges.mjs "$CI_RUN_ID"
+          quality-input/verification/coverage/application-coverage.json
+          quality-input/mutation/summary.json
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
         with:
           path: dist/

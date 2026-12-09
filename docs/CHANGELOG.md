@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.4
+
+- Measure mutation coverage across all application TypeScript and preserve the
+  original core gate. Publish line coverage, branch coverage, and mutation
+  scores from successful main-branch CI.
+
 ## 0.5.3
 
 - Organize the product brief and editorial media under `docs/`. Align the

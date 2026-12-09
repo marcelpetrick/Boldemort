@@ -1,4 +1,4 @@
-import { readdir, readFile } from 'node:fs/promises';
+import { readdir, readFile, writeFile } from 'node:fs/promises';
 import process from 'node:process';
 import coverage from 'istanbul-lib-coverage';
 import sourceMaps from 'istanbul-lib-source-maps';
@@ -60,6 +60,11 @@ for (const name of (await readdir('src'))
       ' lines statements branches functions\n',
   );
 }
+await writeFile(
+  'coverage/application-coverage.json',
+  JSON.stringify({ totals, files: Object.fromEntries(sources) }, null, 2) +
+    '\n',
+);
 let complete = true;
 for (const metric of metrics) {
   const { covered, total } = totals[metric];

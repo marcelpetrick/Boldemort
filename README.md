@@ -3,13 +3,14 @@
 [![CI](https://github.com/marcelpetrick/Boldemort/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/marcelpetrick/Boldemort/actions/workflows/ci.yml)
 [![GitHub Pages](https://github.com/marcelpetrick/Boldemort/actions/workflows/pages.yml/badge.svg)](https://github.com/marcelpetrick/Boldemort/actions/workflows/pages.yml)
 [![Release pipeline](https://github.com/marcelpetrick/Boldemort/actions/workflows/release.yml/badge.svg)](https://github.com/marcelpetrick/Boldemort/actions/workflows/release.yml)
-[![Version 0.5.3](https://img.shields.io/badge/version-0.5.3-6241c2)](docs/CHANGELOG.md)
+[![Version 0.5.4](https://img.shields.io/badge/version-0.5.4-6241c2)](docs/CHANGELOG.md)
 [![License GPL v3 or later](https://img.shields.io/badge/license-GPLv3%20or%20later-blue.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white)](https://vite.dev/)
 [![GFM](https://img.shields.io/badge/Markdown-GFM-24292f)](https://github.github.com/gfm/)
-[![Coverage gate](https://img.shields.io/badge/coverage%20gate-100%25-26704d)](#local-development)
-[![Mutation testing](https://img.shields.io/badge/mutation%20testing-Stryker-f28c28)](#local-development)
+[![Line coverage](https://marcelpetrick.github.io/Boldemort/quality/line.svg)](https://marcelpetrick.github.io/Boldemort/quality/metrics.json)
+[![Branch coverage](https://marcelpetrick.github.io/Boldemort/quality/branch.svg)](https://marcelpetrick.github.io/Boldemort/quality/metrics.json)
+[![Mutation score](https://marcelpetrick.github.io/Boldemort/quality/mutation.svg)](https://marcelpetrick.github.io/Boldemort/quality/metrics.json)
 [![Playwright](https://img.shields.io/badge/tested_with-Playwright-2ead33)](https://playwright.dev/)
 [![Languages](https://img.shields.io/badge/languages-English%20%7C%20Deutsch-6241c2)](#using-the-editor)
 [![Privacy](https://img.shields.io/badge/drafts-local%20browser-26704d)](#using-the-editor)
@@ -123,8 +124,11 @@ function coverage from unit and browser tests combined. The pipeline also
 runs ShellCheck and actionlint when installed.
 
 - Run `npm run performance` for the [long-draft checks](docs/PERFORMANCE.md).
-- Run `npm run mutation` to test the conversion and analysis core in a sandbox.
-  The minimum score is 95%, and reports go to `reports/mutation/`.
+- Run `npm run mutation` to test all application TypeScript in a sandbox.
+  The gate requires at least 80% killed across all generated mutants, with
+  timeouts and runner errors counted in the denominator. The original core
+  also retains its 95% Stryker gate and is compared with its v0.5.1 CI result.
+  Reports and per-file counts are written to `reports/mutation/`.
 
 On supported Linux hosts, Playwright can install system libraries with
 `npx playwright install --with-deps chromium firefox webkit` after the npm
@@ -149,8 +153,9 @@ building, then open <http://127.0.0.1:4173/Boldemort/>.
 
 Set **Settings → Pages → Source** to **GitHub Actions** and the Actions variable
 `PAGES_ENABLED` to `true` to enable public deployment. Successful main-branch
-CI triggers Pages deployment. The Pages workflow can also be dispatched for
-the current tip of `main`.
+CI triggers Pages deployment and publishes the three measured quality badges.
+The Pages workflow can also be dispatched for the current tip of `main` when that
+commit has a successful push CI run.
 
 For a release, update the package version, README badge, and changelog.
 Verify the pipeline and push a matching SemVer tag from `main`. The release

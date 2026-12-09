@@ -256,8 +256,12 @@ describe('writing assistance', () => {
     for (const locale of ['en', 'de'] as const) {
       for (const key of Object.keys(messages) as Array<keyof typeof messages>)
         expect(localize(locale, key)).toBeTruthy();
-      for (const key of Object.keys(help) as Array<keyof typeof help>)
-        expect(explanation(locale, key).long).toBeTruthy();
+      for (const key of Object.keys(help) as Array<keyof typeof help>) {
+        const { short, long } = explanation(locale, key);
+        expect(short.trim()).not.toBe('');
+        expect(long.trim()).not.toBe('');
+        expect(long).not.toBe(short);
+      }
     }
     expect(localize('de', 'line', { line: '2' })).toBe('Zeile 2');
   });

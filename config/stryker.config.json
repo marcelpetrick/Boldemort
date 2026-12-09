@@ -3,18 +3,14 @@
   "vitest": {
     "configFile": "config/vitest.config.ts"
   },
-  "mutate": [
-    "src/analysis.ts",
-    "src/document.ts",
-    "src/markdown.ts",
-    "src/selection.ts",
-    "src/unicode.ts"
-  ],
+  "mutate": ["src/**/*.ts"],
   "ignorePatterns": [
     "**",
     "!src/**/*.ts",
+    "!src/style.css",
     "!tests/**/*.test.ts",
     "!package.json",
+    "!index.html",
     "!config/tsconfig.json",
     "!config/vitest.config.ts"
   ],
@@ -27,7 +23,7 @@
   "thresholds": {
     "high": 98,
     "low": 95,
-    "break": 95
+    "break": 80
   },
   "clearTextReporter": {
     "reportTests": false,

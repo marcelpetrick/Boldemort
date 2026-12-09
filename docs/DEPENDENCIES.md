@@ -160,6 +160,8 @@ optional packages for other platforms.
 | @types/node | 26.6.11 | MIT | Direct development | Node type definitions for tooling. |
 | @types/unist | 2.0.11 | MIT | Transitive development | Dependency of a package listed here. |
 | @types/unist | 3.0.3 | MIT | Transitive runtime | Dependency of a package listed here. |
+| @types/whatwg-mimetype | 3.0.2 | MIT | Transitive development | Dependency of a package listed here. |
+| @types/ws | 8.18.2 | MIT | Transitive development | Dependency of a package listed here. |
 | @typescript-eslint/eslint-plugin | 8.75.0 | MIT | Transitive development | Dependency of a package listed here. |
 | @typescript-eslint/parser | 8.75.0 | MIT | Transitive development | Dependency of a package listed here. |
 | @typescript-eslint/project-service | 8.75.0 | MIT | Transitive development | Dependency of a package listed here. |
@@ -191,6 +193,7 @@ optional packages for other platforms.
 | brace-expansion | 5.1.4 | MIT | Transitive development | Dependency of a package listed here. |
 | braces | 3.0.3 | MIT | Transitive development | Dependency of a package listed here. |
 | browserslist | 4.29.6 | MIT | Transitive development | Dependency of a package listed here. |
+| buffer-image-size | 0.6.4 | MIT | Transitive development | Dependency of a package listed here. |
 | cacheable | 2.5.0 | MIT | Transitive development | Dependency of a package listed here. |
 | call-bind-apply-helpers | 1.0.2 | MIT | Transitive development | Dependency of a package listed here. |
 | call-bound | 1.0.4 | MIT | Transitive development | Dependency of a package listed here. |
@@ -223,6 +226,7 @@ optional packages for other platforms.
 | electron-to-chromium | 1.5.491 | ISC | Transitive development | Dependency of a package listed here. |
 | emoji-regex | 10.6.0 | MIT | Transitive development | Dependency of a package listed here. |
 | empathic | 2.1.0 | MIT | Transitive development | Dependency of a package listed here. |
+| entities | 7.0.1 | BSD-2-Clause | Transitive development | Dependency of a package listed here. |
 | entities | 8.1.0 | BSD-2-Clause | Transitive development | Dependency of a package listed here. |
 | env-paths | 2.2.1 | MIT | Transitive development | Dependency of a package listed here. |
 | es-define-property | 1.0.1 | MIT | Transitive development | Dependency of a package listed here. |
@@ -277,6 +281,7 @@ optional packages for other platforms.
 | globals | 17.15.0 | MIT | Direct development | Browser and Node global names for linting. |
 | globby | 16.2.4 | MIT | Transitive development | Dependency of a package listed here. |
 | gopd | 1.2.0 | MIT | Transitive development | Dependency of a package listed here. |
+| happy-dom | 21.0.4 | MIT | Direct development | Runs editor DOM behavior tests in the mutation sandbox. |
 | has-symbols | 1.1.0 | MIT | Transitive development | Dependency of a package listed here. |
 | hashery | 1.5.1 | MIT | Transitive development | Dependency of a package listed here. |
 | hasown | 2.0.4 | MIT | Transitive development | Dependency of a package listed here. |
@@ -504,10 +509,12 @@ optional packages for other platforms.
 | vite-plugin-istanbul | 9.0.1 | MIT | Direct development | Instruments browser code in test builds. |
 | vitest | 5.1.2 | MIT | Direct development | Unit test runner. |
 | weapon-regex | 2.0.6 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
+| whatwg-mimetype | 3.0.0 | MIT | Transitive development | Dependency of a package listed here. |
 | which | 2.0.2 | ISC | Transitive development | Dependency of a package listed here. |
 | why-is-node-running | 3.2.1 | MIT | Transitive development | Dependency of a package listed here. |
 | word-wrap | 1.2.5 | MIT | Transitive development | Dependency of a package listed here. |
 | write-file-atomic | 8.0.0 | ISC | Transitive development | Dependency of a package listed here. |
+| ws | 8.23.1 | MIT | Transitive development | Dependency of a package listed here. |
 | yallist | 3.1.1 | ISC | Transitive development | Dependency of a package listed here. |
 | yocto-queue | 0.1.0 | MIT | Transitive development | Dependency of a package listed here. |
 | yoctocolors | 2.2.0 | MIT | Transitive development | Dependency of a package listed here. |

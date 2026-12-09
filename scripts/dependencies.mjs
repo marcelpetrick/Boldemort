@@ -19,6 +19,7 @@ const purpose = {
   '@vitest/coverage-v8': 'Unit test coverage.',
   eslint: 'JavaScript and TypeScript static linting.',
   globals: 'Browser and Node global names for linting.',
+  'happy-dom': 'Runs editor DOM behavior tests in the mutation sandbox.',
   'html-validate': 'Static HTML and accessibility-markup validation.',
   'istanbul-lib-coverage': 'Browser coverage aggregation.',
   'istanbul-lib-source-maps':

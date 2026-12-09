@@ -34,6 +34,11 @@ The [product vision](vision.md) sets the requirements. The
 - Coverage must be complete for lines, statements, branches, and functions.
   Code that the parser or earlier checks make unreachable is removed rather
   than excluded from coverage, and each remaining branch has a test.
+- Mutation checks run against every application TypeScript module. The overall
+  score is assertion-killed mutants divided by all reported mutants, including
+  survivors, uncovered mutants, timeouts, and runner errors. The five original
+  modules also retain their baseline comparison under Stryker’s own formula.
+  HTML and CSS are exercised by browser tests.
 - Formatting shortcuts follow Word and Google Docs: Ctrl or Cmd with B, I,
   U, Shift+X for strikethrough, and Shift+8 for bullets. They apply only
   while the draft has focus, so Ctrl+U opens page source everywhere else.
