@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.2
+
+- Update the pinned development toolchain and resolve npm audit findings in
+  cross-spawn and minimatch.
+
 ## 0.5.1
 
 - Keep local saving off even when another tab is finishing a save. Report

@@ -113,6 +113,25 @@
 3. Run the shared pipeline, push the reviewed commit and matching SemVer
    tag, and verify the public release, SHA-256 checksum, and deployed build.
 
+## Repository maintenance
+
+1. Establish the v0.5.1 release and `main` baselines. Verify the archive
+   checksum and workflow conclusions. Reproduce current installation,
+   audit, and pipeline failures in an isolated copy.
+2. Verify exact dependency and workflow pins against upstream releases.
+   Apply compatible fixes, regenerate the inventory, and require a clean
+   install and audit. Exercise the editor in Chromium, Firefox, and WebKit.
+3. Keep the product brief canonical when moving it into `docs/`. Check
+   maintained Markdown, local and external links, and all Mermaid diagrams.
+   Confirm the text describes default-on browser draft saving.
+4. Publish separate line, branch, and mutation measurements from successful
+   main-branch CI. Ensure a failed check cannot replace the published metrics.
+5. Preserve complete application coverage and the existing mutation gate.
+   Measure first-party TypeScript across the mutation suite, with timeouts
+   and unexecuted mutants receiving no credit toward the maintenance gate.
+6. Review and verify the exact release candidate locally and on GitHub.
+   Check its tag, public assets, and checksum, then remove temporary outputs.
+
 ## Progress
 
 - The second sandboxed mutation checkpoint reached 95.48% with zero

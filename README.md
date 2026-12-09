@@ -3,7 +3,7 @@
 [![CI](https://github.com/marcelpetrick/Boldemort/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/marcelpetrick/Boldemort/actions/workflows/ci.yml)
 [![GitHub Pages](https://github.com/marcelpetrick/Boldemort/actions/workflows/pages.yml/badge.svg)](https://github.com/marcelpetrick/Boldemort/actions/workflows/pages.yml)
 [![Release pipeline](https://github.com/marcelpetrick/Boldemort/actions/workflows/release.yml/badge.svg)](https://github.com/marcelpetrick/Boldemort/actions/workflows/release.yml)
-[![Version 0.5.1](https://img.shields.io/badge/version-0.5.1-6241c2)](docs/CHANGELOG.md)
+[![Version 0.5.2](https://img.shields.io/badge/version-0.5.2-6241c2)](docs/CHANGELOG.md)
 [![License GPL v3 or later](https://img.shields.io/badge/license-GPLv3%20or%20later-blue.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white)](https://vite.dev/)
@@ -104,7 +104,7 @@ file copy.
 
 ## Local development
 
-Use Node.js 24.22.3 and npm to match CI.
+Use Node.js 24.23.0 and npm to match CI.
 
 ```sh
 npm ci
@@ -135,7 +135,7 @@ Playwright container as CI.
 docker run --rm --ipc=host --user "$(id -u):$(id -g)" \
   --env npm_config_cache=/tmp/boldemort-npm-cache \
   --volume "$PWD:/work" --workdir /work \
-  mcr.microsoft.com/playwright:v1.65.1-noble ./localPipeline.sh
+  mcr.microsoft.com/playwright:v1.65.2-noble ./localPipeline.sh
 ```
 
 Use `./localPipeline.sh --project=chromium --project=firefox` to select which

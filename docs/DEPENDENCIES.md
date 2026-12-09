@@ -74,12 +74,9 @@ optional packages for other platforms.
 | @csstools/media-query-list-parser | 5.0.3 | MIT | Transitive development | Dependency of a package listed here. |
 | @csstools/selector-resolve-nested | 4.0.2 | MIT-0 | Transitive development | Dependency of a package listed here. |
 | @csstools/selector-specificity | 6.0.1 | MIT-0 | Transitive development | Dependency of a package listed here. |
-| @emnapi/core | 2.0.0-beta.2 | MIT | Transitive development | Dependency of a package listed here. |
-| @emnapi/runtime | 2.0.0-beta.2 | MIT | Transitive development | Dependency of a package listed here. |
-| @emnapi/wasi-threads | 2.2.0 | MIT | Transitive development | Dependency of a package listed here. |
 | @eslint-community/eslint-utils | 4.10.1 | MIT | Transitive development | Dependency of a package listed here. |
 | @eslint-community/regexpp | 4.12.3 | MIT | Transitive development | Dependency of a package listed here. |
-| @eslint/config-array | 0.23.6 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
+| @eslint/config-array | 0.23.7 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
 | @eslint/config-helpers | 0.7.0 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
 | @eslint/core | 1.2.1 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
 | @eslint/js | 10.0.1 | MIT | Direct development | Recommended JavaScript lint rules. |
@@ -118,29 +115,28 @@ optional packages for other platforms.
 | @jridgewell/trace-mapping | 0.3.31 | MIT | Transitive development | Dependency of a package listed here. |
 | @keyv/bigmap | 1.3.1 | MIT | Transitive development | Dependency of a package listed here. |
 | @keyv/serialize | 1.1.1 | MIT | Transitive development | Dependency of a package listed here. |
-| @napi-rs/wasm-runtime | 1.2.6 | MIT | Transitive development | Dependency of a package listed here. |
 | @nodelib/fs.scandir | 2.1.5 | MIT | Transitive development | Dependency of a package listed here. |
 | @nodelib/fs.stat | 2.0.5 | MIT | Transitive development | Dependency of a package listed here. |
 | @nodelib/fs.walk | 1.2.8 | MIT | Transitive development | Dependency of a package listed here. |
-| @oxc-project/types | 0.156.0 | MIT | Transitive development | Dependency of a package listed here. |
-| @playwright/test | 1.65.1 | Apache-2.0 | Direct development | Cross-engine browser test runner. |
-| @rolldown/binding-android-arm-eabi | 1.2.19 | MIT | Transitive development | Dependency of a package listed here. |
-| @rolldown/binding-android-arm64 | 1.2.19 | MIT | Transitive development | Dependency of a package listed here. |
-| @rolldown/binding-darwin-arm64 | 1.2.19 | MIT | Transitive development | Dependency of a package listed here. |
-| @rolldown/binding-darwin-x64 | 1.2.19 | MIT | Transitive development | Dependency of a package listed here. |
-| @rolldown/binding-freebsd-x64 | 1.2.19 | MIT | Transitive development | Dependency of a package listed here. |
-| @rolldown/binding-linux-arm-gnueabihf | 1.2.19 | MIT | Transitive development | Dependency of a package listed here. |
-| @rolldown/binding-linux-arm64-gnu | 1.2.19 | MIT | Transitive development | Dependency of a package listed here. |
-| @rolldown/binding-linux-arm64-musl | 1.2.19 | MIT | Transitive development | Dependency of a package listed here. |
-| @rolldown/binding-linux-ppc64-gnu | 1.2.19 | MIT | Transitive development | Dependency of a package listed here. |
-| @rolldown/binding-linux-s390x-gnu | 1.2.19 | MIT | Transitive development | Dependency of a package listed here. |
-| @rolldown/binding-linux-x64-gnu | 1.2.19 | MIT | Transitive development | Dependency of a package listed here. |
-| @rolldown/binding-linux-x64-musl | 1.2.19 | MIT | Transitive development | Dependency of a package listed here. |
-| @rolldown/binding-openharmony-arm64 | 1.2.19 | MIT | Transitive development | Dependency of a package listed here. |
-| @rolldown/binding-wasm32-wasi | 1.2.19 | MIT | Transitive development | Dependency of a package listed here. |
-| @rolldown/binding-win32-arm64-msvc | 1.2.19 | MIT | Transitive development | Dependency of a package listed here. |
-| @rolldown/binding-win32-x64-msvc | 1.2.19 | MIT | Transitive development | Dependency of a package listed here. |
-| @rolldown/pluginutils | 1.1.1 | MIT | Transitive development | Dependency of a package listed here. |
+| @oxc-project/types | 0.161.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @playwright/test | 1.65.2 | Apache-2.0 | Direct development | Cross-engine browser test runner. |
+| @rolldown/binding-android-arm-eabi | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @rolldown/binding-android-arm64 | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @rolldown/binding-darwin-arm64 | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @rolldown/binding-darwin-x64 | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @rolldown/binding-freebsd-x64 | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @rolldown/binding-linux-arm-gnueabihf | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @rolldown/binding-linux-arm64-gnu | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @rolldown/binding-linux-arm64-musl | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @rolldown/binding-linux-ppc64-gnu | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @rolldown/binding-linux-s390x-gnu | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @rolldown/binding-linux-x64-gnu | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @rolldown/binding-linux-x64-musl | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @rolldown/binding-openharmony-arm64 | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @rolldown/binding-wasm32-wasi | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @rolldown/binding-win32-arm64-msvc | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @rolldown/binding-win32-x64-msvc | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @rolldown/pluginutils | 1.1.2 | MIT | Transitive development | Dependency of a package listed here. |
 | @sec-ant/readable-stream | 0.4.1 | MIT | Transitive development | Dependency of a package listed here. |
 | @sidvind/better-ajv-errors | 7.0.0 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
 | @sindresorhus/merge-streams | 4.0.0 | MIT | Transitive development | Dependency of a package listed here. |
@@ -149,7 +145,6 @@ optional packages for other platforms.
 | @stryker-mutator/instrumenter | 10.1.1 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
 | @stryker-mutator/util | 10.1.1 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
 | @stryker-mutator/vitest-runner | 10.1.1 | Apache-2.0 | Direct development | Runs unit tests against isolated mutations. |
-| @tybys/wasm-util | 0.10.5 | MIT | Transitive development | Dependency of a package listed here. |
 | @types/babel__generator | 7.27.0 | MIT | Transitive development | Dependency of a package listed here. |
 | @types/chai | 5.2.3 | MIT | Transitive development | Dependency of a package listed here. |
 | @types/debug | 4.1.13 | MIT | Transitive runtime | Dependency of a package listed here. |
@@ -162,19 +157,19 @@ optional packages for other platforms.
 | @types/katex | 0.16.8 | MIT | Transitive development | Dependency of a package listed here. |
 | @types/mdast | 4.0.4 | MIT | Transitive runtime | Dependency of a package listed here. |
 | @types/ms | 2.1.0 | MIT | Transitive runtime | Dependency of a package listed here. |
-| @types/node | 26.6.10 | MIT | Direct development | Node type definitions for tooling. |
+| @types/node | 26.6.11 | MIT | Direct development | Node type definitions for tooling. |
 | @types/unist | 2.0.11 | MIT | Transitive development | Dependency of a package listed here. |
 | @types/unist | 3.0.3 | MIT | Transitive runtime | Dependency of a package listed here. |
-| @typescript-eslint/eslint-plugin | 8.74.0 | MIT | Transitive development | Dependency of a package listed here. |
-| @typescript-eslint/parser | 8.74.0 | MIT | Transitive development | Dependency of a package listed here. |
-| @typescript-eslint/project-service | 8.74.0 | MIT | Transitive development | Dependency of a package listed here. |
-| @typescript-eslint/scope-manager | 8.74.0 | MIT | Transitive development | Dependency of a package listed here. |
-| @typescript-eslint/tsconfig-utils | 8.74.0 | MIT | Transitive development | Dependency of a package listed here. |
-| @typescript-eslint/type-utils | 8.74.0 | MIT | Transitive development | Dependency of a package listed here. |
-| @typescript-eslint/types | 8.74.0 | MIT | Transitive development | Dependency of a package listed here. |
-| @typescript-eslint/typescript-estree | 8.74.0 | MIT | Transitive development | Dependency of a package listed here. |
-| @typescript-eslint/utils | 8.74.0 | MIT | Transitive development | Dependency of a package listed here. |
-| @typescript-eslint/visitor-keys | 8.74.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @typescript-eslint/eslint-plugin | 8.75.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @typescript-eslint/parser | 8.75.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @typescript-eslint/project-service | 8.75.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @typescript-eslint/scope-manager | 8.75.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @typescript-eslint/tsconfig-utils | 8.75.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @typescript-eslint/type-utils | 8.75.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @typescript-eslint/types | 8.75.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @typescript-eslint/typescript-estree | 8.75.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @typescript-eslint/utils | 8.75.0 | MIT | Transitive development | Dependency of a package listed here. |
+| @typescript-eslint/visitor-keys | 8.75.0 | MIT | Transitive development | Dependency of a package listed here. |
 | @vitest/coverage-v8 | 5.1.2 | MIT | Direct development | Unit test coverage. |
 | @vitest/istanbul-lib-coverage | 2.1.1 | MIT | Transitive development | Dependency of a package listed here. |
 | @vitest/istanbul-lib-report | 2.1.1 | MIT | Transitive development | Dependency of a package listed here. |
@@ -193,7 +188,7 @@ optional packages for other platforms.
 | axe-core | 4.14.1 | MPL-2.0 | Transitive development | Dependency of a package listed here. |
 | balanced-match | 4.0.4 | MIT | Transitive development | Dependency of a package listed here. |
 | baseline-browser-mapping | 2.11.38 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
-| brace-expansion | 5.0.13 | MIT | Transitive development | Dependency of a package listed here. |
+| brace-expansion | 5.1.4 | MIT | Transitive development | Dependency of a package listed here. |
 | braces | 3.0.3 | MIT | Transitive development | Dependency of a package listed here. |
 | browserslist | 4.29.6 | MIT | Transitive development | Dependency of a package listed here. |
 | cacheable | 2.5.0 | MIT | Transitive development | Dependency of a package listed here. |
@@ -214,7 +209,7 @@ optional packages for other platforms.
 | commander | 15.1.0 | MIT | Transitive development | Dependency of a package listed here. |
 | convert-source-map | 2.0.0 | MIT | Transitive development | Dependency of a package listed here. |
 | cosmiconfig | 10.0.1 | MIT | Transitive development | Dependency of a package listed here. |
-| cross-spawn | 7.0.6 | MIT | Transitive development | Dependency of a package listed here. |
+| cross-spawn | 7.1.1 | MIT | Transitive development | Dependency of a package listed here. |
 | css-tree | 3.2.1 | MIT | Transitive development | Dependency of a package listed here. |
 | debug | 4.4.3 | MIT | Transitive runtime | Dependency of a package listed here. |
 | decode-named-character-reference | 1.3.0 | MIT | Transitive runtime | Dependency of a package listed here. |
@@ -237,7 +232,7 @@ optional packages for other platforms.
 | escalade | 3.2.0 | MIT | Transitive development | Dependency of a package listed here. |
 | escape-string-regexp | 4.0.0 | MIT | Transitive development | Dependency of a package listed here. |
 | escape-string-regexp | 5.0.0 | MIT | Transitive runtime | Dependency of a package listed here. |
-| eslint | 10.15.0 | MIT | Direct development | JavaScript and TypeScript static linting. |
+| eslint | 10.16.0 | MIT | Direct development | JavaScript and TypeScript static linting. |
 | eslint-scope | 9.1.2 | BSD-2-Clause | Transitive development | Dependency of a package listed here. |
 | eslint-visitor-keys | 3.4.3 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
 | eslint-visitor-keys | 5.0.1 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
@@ -276,10 +271,10 @@ optional packages for other platforms.
 | get-package-type | 0.1.0 | MIT | Transitive development | Dependency of a package listed here. |
 | get-proto | 1.0.1 | MIT | Transitive development | Dependency of a package listed here. |
 | get-stream | 9.0.1 | MIT | Transitive development | Dependency of a package listed here. |
-| glob | 14.0.6 | BlueOak-1.0.0 | Transitive development | Dependency of a package listed here. |
+| glob | 15.0.3 | BlueOak-1.0.0 | Transitive development | Dependency of a package listed here. |
 | glob-parent | 5.1.2 | ISC | Transitive development | Dependency of a package listed here. |
 | glob-parent | 6.0.2 | ISC | Transitive development | Dependency of a package listed here. |
-| globals | 17.14.0 | MIT | Direct development | Browser and Node global names for linting. |
+| globals | 17.15.0 | MIT | Direct development | Browser and Node global names for linting. |
 | globby | 16.2.4 | MIT | Transitive development | Dependency of a package listed here. |
 | gopd | 1.2.0 | MIT | Transitive development | Dependency of a package listed here. |
 | has-symbols | 1.1.0 | MIT | Transitive development | Dependency of a package listed here. |
@@ -287,11 +282,12 @@ optional packages for other platforms.
 | hasown | 2.0.4 | MIT | Transitive development | Dependency of a package listed here. |
 | hookified | 1.15.1 | MIT | Transitive development | Dependency of a package listed here. |
 | hookified | 2.2.0 | MIT | Transitive development | Dependency of a package listed here. |
-| html-validate | 11.22.1 | MIT | Direct development | Static HTML and accessibility-markup validation. |
+| html-validate | 11.27.0 | MIT | Direct development | Static HTML and accessibility-markup validation. |
 | human-signals | 8.0.1 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
 | iconv-lite | 0.7.3 | MIT | Transitive development | Dependency of a package listed here. |
 | ignore | 5.3.2 | MIT | Transitive development | Dependency of a package listed here. |
 | ignore | 7.0.16 | MIT | Transitive development | Dependency of a package listed here. |
+| ignore | 7.0.17 | MIT | Transitive development | Dependency of a package listed here. |
 | import-meta-resolve | 4.2.0 | MIT | Transitive development | Dependency of a package listed here. |
 | imurmurhash | 0.1.4 | MIT | Transitive development | Dependency of a package listed here. |
 | inherits | 2.0.4 | ISC | Transitive development | Dependency of a package listed here. |
@@ -345,7 +341,6 @@ optional packages for other platforms.
 | locate-path | 6.0.0 | MIT | Transitive development | Dependency of a package listed here. |
 | lodash.groupby | 4.6.0 | MIT | Transitive development | Dependency of a package listed here. |
 | longest-streak | 3.1.0 | MIT | Transitive runtime | Dependency of a package listed here. |
-| lru-cache | 11.5.3 | BlueOak-1.0.0 | Transitive development | Dependency of a package listed here. |
 | lru-cache | 5.1.1 | ISC | Transitive development | Dependency of a package listed here. |
 | magic-string | 1.4.5 | MIT | Transitive development | Dependency of a package listed here. |
 | magicast | 0.5.5 | MIT | Transitive development | Dependency of a package listed here. |
@@ -402,8 +397,7 @@ optional packages for other platforms.
 | micromark-util-types | 2.0.3 | MIT | Transitive runtime | Dependency of a package listed here. |
 | micromatch | 4.0.8 | MIT | Transitive development | Dependency of a package listed here. |
 | minimalistic-assert | 1.0.1 | ISC | Transitive development | Dependency of a package listed here. |
-| minimatch | 11.0.9 | BlueOak-1.0.0 | Transitive development | Dependency of a package listed here. |
-| minipass | 7.1.3 | BlueOak-1.0.0 | Transitive development | Dependency of a package listed here. |
+| minimatch | 11.0.12 | BlueOak-1.0.0 | Transitive development | Dependency of a package listed here. |
 | ms | 2.1.3 | MIT | Transitive runtime | Dependency of a package listed here. |
 | mutation-server-protocol | 0.4.1 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
 | mutation-testing-elements | 3.8.4 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
@@ -411,6 +405,7 @@ optional packages for other platforms.
 | mutation-testing-report-schema | 3.8.4 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
 | mute-stream | 4.0.0 | ISC | Transitive development | Dependency of a package listed here. |
 | nanoid | 3.3.20 | MIT | Transitive development | Dependency of a package listed here. |
+| napi-windows-process-start-time | 0.1.0 | MIT | Transitive development | Dependency of a package listed here. |
 | natural-compare | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
 | node-releases | 2.0.65 | MIT | Transitive development | Dependency of a package listed here. |
 | npm-run-path | 6.0.0 | MIT | Transitive development | Dependency of a package listed here. |
@@ -427,18 +422,18 @@ optional packages for other platforms.
 | path-exists | 4.0.0 | MIT | Transitive development | Dependency of a package listed here. |
 | path-key | 3.1.1 | MIT | Transitive development | Dependency of a package listed here. |
 | path-key | 4.0.0 | MIT | Transitive development | Dependency of a package listed here. |
-| path-scurry | 3.0.0 | BlueOak-1.0.0 | Transitive development | Dependency of a package listed here. |
+| path-scurry | 4.1.1 | BlueOak-1.0.0 | Transitive development | Dependency of a package listed here. |
 | picocolors | 1.1.1 | ISC | Transitive development | Dependency of a package listed here. |
 | picomatch | 2.3.2 | MIT | Transitive development | Dependency of a package listed here. |
 | picomatch | 4.0.7 | MIT | Transitive development | Dependency of a package listed here. |
-| playwright | 1.65.1 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
-| playwright-core | 1.65.1 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
-| postcss | 8.5.33 | MIT | Transitive development | Dependency of a package listed here. |
+| playwright | 1.65.2 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
+| playwright-core | 1.65.2 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
+| postcss | 8.5.34 | MIT | Transitive development | Dependency of a package listed here. |
 | postcss-safe-parser | 7.1.0 | MIT | Transitive development | Dependency of a package listed here. |
 | postcss-selector-parser | 7.2.1 | MIT | Transitive development | Dependency of a package listed here. |
 | postcss-value-parser | 4.2.0 | MIT | Transitive development | Dependency of a package listed here. |
 | prelude-ls | 1.2.1 | MIT | Transitive development | Dependency of a package listed here. |
-| prettier | 3.10.1 | MIT | Direct development | Source formatting. |
+| prettier | 3.10.2 | MIT | Direct development | Source formatting. |
 | pretty-ms | 9.3.1 | MIT | Transitive development | Dependency of a package listed here. |
 | progress | 2.0.3 | MIT | Transitive development | Dependency of a package listed here. |
 | prompts | 2.4.2 | MIT | Transitive development | Dependency of a package listed here. |
@@ -451,7 +446,7 @@ optional packages for other platforms.
 | require-from-string | 2.0.2 | MIT | Transitive development | Dependency of a package listed here. |
 | resolve-from | 5.0.0 | MIT | Transitive development | Dependency of a package listed here. |
 | reusify | 1.1.0 | MIT | Transitive development | Dependency of a package listed here. |
-| rolldown | 1.2.19 | MIT | Transitive development | Dependency of a package listed here. |
+| rolldown | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
 | run-parallel | 1.2.0 | MIT | Transitive development | Dependency of a package listed here. |
 | rxjs | 7.8.2 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
 | safer-buffer | 2.1.2 | MIT | Transitive development | Dependency of a package listed here. |
@@ -468,13 +463,13 @@ optional packages for other platforms.
 | slash | 5.1.0 | MIT | Transitive development | Dependency of a package listed here. |
 | smol-toml | 1.9.1 | BSD-3-Clause | Transitive development | Dependency of a package listed here. |
 | source-map | 0.7.6 | BSD-3-Clause | Transitive development | Dependency of a package listed here. |
-| source-map-js | 1.2.3 | BSD-3-Clause | Transitive development | Dependency of a package listed here. |
+| source-map-js | 1.3.0 | BSD-3-Clause | Transitive development | Dependency of a package listed here. |
 | sprintf-js | 1.0.3 | BSD-3-Clause | Transitive development | Dependency of a package listed here. |
 | std-env | 4.3.0 | MIT | Transitive development | Dependency of a package listed here. |
 | string-width | 8.3.0 | MIT | Transitive development | Dependency of a package listed here. |
 | strip-ansi | 7.2.0 | MIT | Transitive development | Dependency of a package listed here. |
 | strip-final-newline | 4.0.0 | MIT | Transitive development | Dependency of a package listed here. |
-| stylelint | 18.1.0 | MIT | Direct development | CSS static linting. |
+| stylelint | 18.2.0 | MIT | Direct development | CSS static linting. |
 | stylelint-config-recommended | 19.0.0 | MIT | Transitive development | Dependency of a package listed here. |
 | stylelint-config-standard | 41.1.0 | MIT | Direct development | Standard CSS lint rules. |
 | test-exclude | 8.0.0 | ISC | Transitive development | Dependency of a package listed here. |
@@ -491,7 +486,7 @@ optional packages for other platforms.
 | typed-inject | 5.0.0 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
 | typed-rest-client | 2.3.1 | MIT | Transitive development | Dependency of a package listed here. |
 | typescript | 6.0.3 | Apache-2.0 | Direct development | TypeScript static type checking. |
-| typescript-eslint | 8.74.0 | MIT | Direct development | TypeScript rules and parser for ESLint. |
+| typescript-eslint | 8.75.0 | MIT | Direct development | TypeScript rules and parser for ESLint. |
 | uc.micro | 3.0.0 | MIT | Transitive development | Dependency of a package listed here. |
 | underscore | 1.13.8 | MIT | Transitive development | Dependency of a package listed here. |
 | undici-types | 8.9.0 | MIT | Transitive development | Dependency of a package listed here. |
@@ -505,7 +500,7 @@ optional packages for other platforms.
 | uri-js | 4.4.1 | BSD-2-Clause | Transitive development | Dependency of a package listed here. |
 | util-deprecate | 1.0.2 | MIT | Transitive development | Dependency of a package listed here. |
 | verkit | 0.5.0 | MIT | Transitive development | Dependency of a package listed here. |
-| vite | 8.3.8 | MIT | Direct development | Bundles local static assets and runs the dev server. |
+| vite | 8.4.2 | MIT | Direct development | Bundles local static assets and runs the dev server. |
 | vite-plugin-istanbul | 9.0.1 | MIT | Direct development | Instruments browser code in test builds. |
 | vitest | 5.1.2 | MIT | Direct development | Unit test runner. |
 | weapon-regex | 2.0.6 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
