@@ -2,7 +2,7 @@
 
 ## Start here
 
-1. Read `vision.md`, the canonical product brief.
+1. Read [the product vision](docs/vision.md), the canonical product brief.
 2. Read [the plan](docs/PLAN.md), [the decisions](docs/DECISIONS.md), and
    [the README](README.md).
 3. Update the plan with acceptance scenarios and ordered deliverables before

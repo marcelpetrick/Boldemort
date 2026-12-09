@@ -14,7 +14,7 @@ from matplotlib import pyplot as plt
 from matplotlib.ticker import PercentFormatter
 
 ROOT = Path(__file__).resolve().parent.parent
-MEDIA = ROOT / "media"
+MEDIA = ROOT / "docs" / "media"
 PALETTE = ["#6241b5", "#235dae", "#138668", "#9b5998", "#c66b1a"]
 
 

@@ -2,7 +2,7 @@
 
 <!-- markdownlint-configure-file { "MD013": { "tables": false } } -->
 
-The [product vision](../vision.md) is the full brief. This page lists the main
+The [product vision](vision.md) is the full brief. This page lists the main
 checks for the editor and its delivery workflow.
 
 ## Editor and presentation

@@ -3,7 +3,7 @@
 [![CI](https://github.com/marcelpetrick/Boldemort/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/marcelpetrick/Boldemort/actions/workflows/ci.yml)
 [![GitHub Pages](https://github.com/marcelpetrick/Boldemort/actions/workflows/pages.yml/badge.svg)](https://github.com/marcelpetrick/Boldemort/actions/workflows/pages.yml)
 [![Release pipeline](https://github.com/marcelpetrick/Boldemort/actions/workflows/release.yml/badge.svg)](https://github.com/marcelpetrick/Boldemort/actions/workflows/release.yml)
-[![Version 0.5.2](https://img.shields.io/badge/version-0.5.2-6241c2)](docs/CHANGELOG.md)
+[![Version 0.5.3](https://img.shields.io/badge/version-0.5.3-6241c2)](docs/CHANGELOG.md)
 [![License GPL v3 or later](https://img.shields.io/badge/license-GPLv3%20or%20later-blue.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white)](https://vite.dev/)
@@ -28,12 +28,12 @@ processes your text in the browser without sending it to a server.
 
 **Developed with AI assistance.**
 
-![The Boldemort editor with a sample Unicode draft and a LinkedIn length estimate](media/editor.png)
+![The Boldemort editor with a sample Unicode draft and a LinkedIn length estimate](docs/media/editor.png)
 
-[Dark theme](media/editor-dark.png) · [Bavarian theme](media/editor-bavarian.png)
+[Dark theme](docs/media/editor-dark.png) · [Bavarian theme](docs/media/editor-bavarian.png)
 
-[Watch Markdown to copyable Unicode](media/linkedin-formatting.gif) ·
-[Watch Random font turn on and off](media/linkedin-random-font.gif) ·
+[Watch Markdown to copyable Unicode](docs/media/linkedin-formatting.gif) ·
+[Watch Random font turn on and off](docs/media/linkedin-random-font.gif) ·
 [Read the demo storyboards](docs/DEMO.md)
 
 ## Using the editor
@@ -84,23 +84,23 @@ uses LF line endings.
 
 **Save draft locally** is on by default. Reload or reopen the same URL in
 the same browser profile to recover your draft and editing mode. Turning
-saving off deletes the saved copy immediately and leaves the text in your
-open tab. Turning it back on saves the text you are editing. **Clear draft**
-also deletes the saved copy after confirmation. Undo history starts fresh on
-each load. If you edit in several tabs, the last saved change is the one
-you'll see when you reopen the site. If the browser rejects a setting change,
-the previous setting stays selected. If saving is off and deletion fails, the
-editor warns you and keeps the older copy closed. Use **Export** for a separate
-file copy.
+saving off removes the saved copy when browser storage is available and
+keeps the text in the open tab. Turning it back on saves the current draft.
+**Clear draft** deletes the saved copy after confirmation. Undo history
+starts fresh on each load. If you edit in multiple tabs, the most recent
+saved edit is the one you see on reopening. A rejected setting change leaves
+the previous setting in place. If deletion fails after turning saving off,
+the editor warns you and keeps the older copy closed. Use **Export** for a
+separate file copy.
 
 ## Repository layout
 
-- [Architecture and diagrams](docs/ARCHITECTURE.md), [product vision](vision.md),
+- [Architecture and diagrams](docs/ARCHITECTURE.md), [product vision](docs/vision.md),
   and [implementation plan](docs/PLAN.md)
 - [Application source](src/), [tests](tests/), [tool configuration](config/), and
   [maintenance scripts](scripts/)
 - [Requirements and checks](docs/REQUIREMENTS.md),
-  [dependency inventory](docs/DEPENDENCIES.md), and [editor media](media/)
+  [dependency inventory](docs/DEPENDENCIES.md), and [editor media](docs/media/)
 
 ## Local development
 
@@ -161,9 +161,9 @@ dependency inventory and license notices. A manual Release workflow run on
 
 ## History
 
-![Application line coverage and both mutation scores by version](media/coverage-history.png)
+![Application line coverage and both mutation scores by version](docs/media/coverage-history.png)
 
-![Tracked source and test lines by area and version](media/code-history.png)
+![Tracked source and test lines by area and version](docs/media/code-history.png)
 
 The charts run through the last recorded v0.4.0 build. The coverage chart
 uses CI results. The code chart counts lines in tracked app files and tests.

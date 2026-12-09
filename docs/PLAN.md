@@ -146,8 +146,8 @@
   undo, and storage failures in Chromium, Firefox, and WebKit. Verified the
   0.5.0 archive checksum and repeated the storage checks across a full
   Chromium restart using the unpacked site.
-- Vision intake complete. Both input files matched byte for byte. The root
-  `vision.md` is the canonical copy.
+- Vision intake complete. Both input files matched byte for byte.
+  [The product vision](vision.md) contains the canonical copy.
 - Editor first pass complete. The browser workflow is running on Chromium and
   Firefox. Next, wire the release checks and strengthen coverage across the
   whole editor.
@@ -202,7 +202,7 @@
 - Move Help and Clear draft to the editor controls. Make warnings and errors
   easier to notice and act on in both languages. Verify the placement and
   message states in browser tests, review the changes, then record a short
-  editor demonstration under `media/` and publish the verified build.
+  editor demonstration under `docs/media/` and publish the verified build.
 - Profile long-draft selection, formatting, conversion, and analysis on a
   production-equivalent workload. Record up to five measured bottlenecks,
   verify fixes against the same corpus, and run a timing guard in the shared

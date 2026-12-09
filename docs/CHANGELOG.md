@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.3
+
+- Organize the product brief and editorial media under `docs/`. Align the
+  draft-saving acceptance checks with the editor.
+
 ## 0.5.2
 
 - Update the pinned development toolchain and resolve npm audit findings in

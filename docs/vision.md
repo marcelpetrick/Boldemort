@@ -61,8 +61,8 @@ GitHub Pages paths. The name plays on “bold” and “Voldemort.”
 ## 2. Scope, source of truth, and decision status
 
 Use this file for product requirements and acceptance tests. The
-[decisions](docs/DECISIONS.md) describe current defaults, and the
-[implementation plan](docs/PLAN.md) tracks the work.
+[decisions](DECISIONS.md) describe current defaults, and the
+[implementation plan](PLAN.md) tracks the work.
 
 **Decision labels:**
 
@@ -504,7 +504,7 @@ after it is exceeded. Keep typing, copying, and exporting available.
 
 ### Presets in Boldemort
 
-The [preset configuration](src/analysis.ts) records the source and review
+The [preset configuration](../src/analysis.ts) records the source and review
 date for each estimate. Future changes should check those sources first.
 
 | Destination | Estimated limit in UTF-16 units | Label shown |
@@ -626,7 +626,8 @@ InMail needs more than one profile.
 
 ### Privacy and security
 
-- Document contents stay in browser memory until explicitly exported/copied.
+- Drafts stay in browser memory and, by default, this browser profile’s local
+  storage.
   **Do not transmit entered text** to remote services.
 - No telemetry, cookies for tracking, accounts, or external text-conversion
   services.
@@ -682,10 +683,10 @@ InMail needs more than one profile.
 ### Repository layout
 
 - `index.html` and `src/` hold the editor.
-- `tests/`, `config/`, and [localPipeline.sh](localPipeline.sh) hold the checks.
+- `tests/`, `config/`, and [localPipeline.sh](../localPipeline.sh) hold the checks.
 - `scripts/` holds build and maintenance tools.
-- `docs/` holds the [architecture](docs/ARCHITECTURE.md),
-  [changelog](docs/CHANGELOG.md), and [dependency inventory](docs/DEPENDENCIES.md).
+- `docs/` holds the [architecture](ARCHITECTURE.md),
+  [changelog](CHANGELOG.md), and [dependency inventory](DEPENDENCIES.md).
 - `.github/workflows/` holds CI, Pages deployment, and release workflows.
 
 Commit the lockfile and keep builds reproducible.
@@ -761,8 +762,8 @@ checklist for verification.
       document.
 - [ ] Clipboard failure leaves the user's text intact and is explained
       accessibly.
-- [ ] Save/export to `.md` and `.txt` works without a backend; no automatic
-      saving occurs.
+- [ ] Export to `.md` and `.txt` works without a backend. Reopening the
+      same URL restores the saved draft when local saving is enabled.
 - [ ] All five required statistics update with each relevant edit or mode
       change.
 - [ ] Mean/median match controlled sentence examples; empty input never produces
@@ -808,7 +809,7 @@ constitute a complete editor acceptance test.
 
 ## 14. Open product decisions
 
-The [decisions](docs/DECISIONS.md) describe the defaults in use. Keep these
+The [decisions](DECISIONS.md) describe the defaults in use. Keep these
 follow-up questions open until the owner chooses a different behavior.
 
 | Area | Open question | Current or conservative behavior |
@@ -824,8 +825,8 @@ follow-up questions open until the owner chooses a different behavior.
 
 ## 15. Maintenance and release
 
-Follow [AGENTS.md](AGENTS.md) and record work in the
-[implementation plan](docs/PLAN.md). Start with the behavior in this brief
+Follow [AGENTS.md](../AGENTS.md) and record work in the
+[implementation plan](PLAN.md). Start with the behavior in this brief
 and keep new defaults easy to change. Build in small steps, then test the
 normal editor workflows, unsupported conversion cases, and the Pages build.
 Report the checks that ran, known limitations, and deployment status.

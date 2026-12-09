@@ -139,5 +139,5 @@ sequenceDiagram
     UI-->>Writer: Show the converted draft
 ```
 
-See the [product vision](../vision.md) for the conversion guarantees and
+See the [product vision](vision.md) for the conversion guarantees and
 the [README](../README.md#local-development) for build and test commands.

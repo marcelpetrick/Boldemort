@@ -6,7 +6,7 @@ Two silent, looping recordings of the Boldemort editor in Light mode. Both
 show selective formatting, and the ending gives viewers time to read the
 result.
 
-| Time | [Give your post emphasis](../media/linkedin-formatting.gif) | [Change the lettering](../media/linkedin-random-font.gif) |
+| Time | [Give your post emphasis](media/linkedin-formatting.gif) | [Change the lettering](media/linkedin-random-font.gif) |
 | --- | --- | --- |
 | 0.0–1.6 s | Show a two-line plain draft in Markdown mode. | Show a draft with one bold word and plain text. |
 | 1.6–2.8 s | Highlight the phrase “launch on Friday”. | Select “changes the lettering”. |

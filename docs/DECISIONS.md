@@ -1,6 +1,6 @@
 # How Boldemort works
 
-The [product vision](../vision.md) sets the requirements. The
+The [product vision](vision.md) sets the requirements. The
 [implementation plan](PLAN.md) records the work in order.
 
 ## Editor and output
