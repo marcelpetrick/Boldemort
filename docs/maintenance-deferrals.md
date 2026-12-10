@@ -15,7 +15,8 @@
   stable release and still requires TypeScript `>=4.8.4 <6.1.0`.
 - **Recommendation:** Keep 6.0.3. Recheck at the next maintenance cycle or by
   2027-01-09, whichever comes first.
-- **Status:** Awaiting approval for the maintenance release.
+- **Status:** Approved by the maintainer on 2026-12-10 for v0.5.5. Recheck at
+  the next maintenance cycle.
 
 ## M-002 · Playwright 1.66 container image
 
@@ -30,4 +31,5 @@
   update the runner and let CI download browsers that the image lacks.
 - **Recommendation:** Keep 1.65.2. Update the package and image digest
   together once `v1.66.0-noble` is published.
-- **Status:** Open. Recheck at the next maintenance cycle.
+- **Status:** Approved by the maintainer on 2026-12-10 for v0.5.5. Recheck at
+  the next maintenance cycle.
