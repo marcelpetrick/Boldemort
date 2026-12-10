@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.5
+
+- Update Node.js to 24.24.0, html-validate to 11.28.0, @types/node to
+  26.6.12, and the qs and cross-spawn overrides to their latest compatible
+  patches. Record why TypeScript and Playwright keep their current pins.
+
 ## 0.5.4
 
 - Measure mutation coverage across all application TypeScript and preserve the

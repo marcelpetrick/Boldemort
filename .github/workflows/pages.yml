@@ -28,7 +28,7 @@ jobs:
         run: test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f 1)"
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
-          node-version: 24.23.0
+          node-version: 24.24.0
           cache: npm
       - run: npm ci
       - run: npm run build

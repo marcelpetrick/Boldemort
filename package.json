@@ -1,6 +1,6 @@
 {
   "name": "boldemort",
-  "version": "0.5.4",
+  "version": "0.5.5",
   "private": true,
   "type": "module",
   "license": "GPL-3.0-or-later",
@@ -34,12 +34,12 @@
     "@playwright/test": "1.65.2",
     "@stryker-mutator/core": "10.1.1",
     "@stryker-mutator/vitest-runner": "10.1.1",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@vitest/coverage-v8": "5.1.2",
     "eslint": "10.16.0",
     "globals": "17.15.0",
     "happy-dom": "21.0.4",
-    "html-validate": "11.27.0",
+    "html-validate": "11.28.0",
     "istanbul-lib-coverage": "3.2.2",
     "istanbul-lib-source-maps": "5.0.6",
     "markdownlint-cli2": "0.24.2",
@@ -57,12 +57,12 @@
       "glob": "15.0.3"
     },
     "typed-rest-client": {
-      "qs": "6.17.1"
+      "qs": "6.17.2"
     },
     "minimatch": "11.0.12",
     "micromark-extension-math": {
       "katex": "0.19.1"
     },
-    "cross-spawn": "7.1.1"
+    "cross-spawn": "7.1.2"
   }
 }

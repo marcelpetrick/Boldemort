@@ -132,6 +132,17 @@
 6. Review and verify the exact release candidate locally and on GitHub.
    Check its tag, public assets, and checksum, then remove temporary outputs.
 
+## 0.5.5 maintenance
+
+1. Confirm that v0.5.4, its checksum, and the CI, Release, and Pages runs for
+   `main` are green. Recheck Dependabot alerts and deferred updates.
+2. Update exact pins to the latest compatible stable releases. Keep the
+   Playwright runner matched to the CI container image digest.
+3. Render every Mermaid diagram and check all local and external links.
+4. Run the shared pipeline in the CI Playwright container and keep complete
+   line and branch coverage. Mutation testing is left to CI in this cycle.
+5. Push to `main`, then verify CI, the v0.5.5 release and checksum, and Pages.
+
 ## Progress
 
 - The second sandboxed mutation checkpoint reached 95.48% with zero

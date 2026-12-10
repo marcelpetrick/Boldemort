@@ -157,7 +157,7 @@ optional packages for other platforms.
 | @types/katex | 0.16.8 | MIT | Transitive development | Dependency of a package listed here. |
 | @types/mdast | 4.0.4 | MIT | Transitive runtime | Dependency of a package listed here. |
 | @types/ms | 2.1.0 | MIT | Transitive runtime | Dependency of a package listed here. |
-| @types/node | 26.6.11 | MIT | Direct development | Node type definitions for tooling. |
+| @types/node | 26.6.12 | MIT | Direct development | Node type definitions for tooling. |
 | @types/unist | 2.0.11 | MIT | Transitive development | Dependency of a package listed here. |
 | @types/unist | 3.0.3 | MIT | Transitive runtime | Dependency of a package listed here. |
 | @types/whatwg-mimetype | 3.0.2 | MIT | Transitive development | Dependency of a package listed here. |
@@ -212,7 +212,7 @@ optional packages for other platforms.
 | commander | 15.1.0 | MIT | Transitive development | Dependency of a package listed here. |
 | convert-source-map | 2.0.0 | MIT | Transitive development | Dependency of a package listed here. |
 | cosmiconfig | 10.0.1 | MIT | Transitive development | Dependency of a package listed here. |
-| cross-spawn | 7.1.1 | MIT | Transitive development | Dependency of a package listed here. |
+| cross-spawn | 7.1.2 | MIT | Transitive development | Dependency of a package listed here. |
 | css-tree | 3.2.1 | MIT | Transitive development | Dependency of a package listed here. |
 | debug | 4.4.3 | MIT | Transitive runtime | Dependency of a package listed here. |
 | decode-named-character-reference | 1.3.0 | MIT | Transitive runtime | Dependency of a package listed here. |
@@ -287,7 +287,7 @@ optional packages for other platforms.
 | hasown | 2.0.4 | MIT | Transitive development | Dependency of a package listed here. |
 | hookified | 1.15.1 | MIT | Transitive development | Dependency of a package listed here. |
 | hookified | 2.2.0 | MIT | Transitive development | Dependency of a package listed here. |
-| html-validate | 11.27.0 | MIT | Direct development | Static HTML and accessibility-markup validation. |
+| html-validate | 11.28.0 | MIT | Direct development | Static HTML and accessibility-markup validation. |
 | human-signals | 8.0.1 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
 | iconv-lite | 0.7.3 | MIT | Transitive development | Dependency of a package listed here. |
 | ignore | 5.3.2 | MIT | Transitive development | Dependency of a package listed here. |
@@ -445,7 +445,7 @@ optional packages for other platforms.
 | punycode | 2.3.1 | MIT | Transitive development | Dependency of a package listed here. |
 | punycode.js | 2.3.1 | MIT | Transitive development | Dependency of a package listed here. |
 | qified | 0.10.1 | MIT | Transitive development | Dependency of a package listed here. |
-| qs | 6.17.1 | BSD-3-Clause | Transitive development | Dependency of a package listed here. |
+| qs | 6.17.2 | BSD-3-Clause | Transitive development | Dependency of a package listed here. |
 | queue-microtask | 1.2.3 | MIT | Transitive development | Dependency of a package listed here. |
 | re2js | 2.9.1 | MIT | Transitive development | Dependency of a package listed here. |
 | require-from-string | 2.0.2 | MIT | Transitive development | Dependency of a package listed here. |
