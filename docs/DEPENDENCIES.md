@@ -119,7 +119,7 @@ optional packages for other platforms.
 | @nodelib/fs.stat | 2.0.5 | MIT | Transitive development | Dependency of a package listed here. |
 | @nodelib/fs.walk | 1.2.8 | MIT | Transitive development | Dependency of a package listed here. |
 | @oxc-project/types | 0.161.0 | MIT | Transitive development | Dependency of a package listed here. |
-| @playwright/test | 1.65.2 | Apache-2.0 | Direct development | Cross-engine browser test runner. |
+| @playwright/test | 1.66.0 | Apache-2.0 | Direct development | Cross-engine browser test runner. |
 | @rolldown/binding-android-arm-eabi | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
 | @rolldown/binding-android-arm64 | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
 | @rolldown/binding-darwin-arm64 | 1.4.0 | MIT | Transitive development | Dependency of a package listed here. |
@@ -348,7 +348,7 @@ optional packages for other platforms.
 | longest-streak | 3.1.0 | MIT | Transitive runtime | Dependency of a package listed here. |
 | lru-cache | 5.1.1 | ISC | Transitive development | Dependency of a package listed here. |
 | magic-string | 1.4.5 | MIT | Transitive development | Dependency of a package listed here. |
-| magicast | 0.5.5 | MIT | Transitive development | Dependency of a package listed here. |
+| magicast | 0.5.6 | MIT | Transitive development | Dependency of a package listed here. |
 | markdown-it | 15.0.3 | MIT | Transitive development | Dependency of a package listed here. |
 | markdown-table | 3.1.0 | MIT | Transitive runtime | Dependency of a package listed here. |
 | markdownlint | 0.42.2 | MIT | Transitive development | Dependency of a package listed here. |
@@ -431,8 +431,8 @@ optional packages for other platforms.
 | picocolors | 1.1.1 | ISC | Transitive development | Dependency of a package listed here. |
 | picomatch | 2.3.2 | MIT | Transitive development | Dependency of a package listed here. |
 | picomatch | 4.0.7 | MIT | Transitive development | Dependency of a package listed here. |
-| playwright | 1.65.2 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
-| playwright-core | 1.65.2 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
+| playwright | 1.66.0 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
+| playwright-core | 1.66.0 | Apache-2.0 | Transitive development | Dependency of a package listed here. |
 | postcss | 8.5.34 | MIT | Transitive development | Dependency of a package listed here. |
 | postcss-safe-parser | 7.1.0 | MIT | Transitive development | Dependency of a package listed here. |
 | postcss-selector-parser | 7.2.1 | MIT | Transitive development | Dependency of a package listed here. |

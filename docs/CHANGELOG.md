@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.6
+
+- Update Playwright to 1.66.0 and pin the matching `v1.66.0-noble` CI
+  container image by digest.
+
 ## 0.5.5
 
 - Update Node.js to 24.24.0, html-validate to 11.28.0, @types/node to

@@ -143,6 +143,14 @@
    line and branch coverage. Mutation testing is left to CI in this cycle.
 5. Push to `main`, then verify CI, the v0.5.5 release and checksum, and Pages.
 
+## 0.5.6 maintenance
+
+1. Recheck the v0.5.5 baseline, Dependabot, and deferrals M-001 and M-002.
+2. Update Playwright with its multi-architecture CI image digest and close
+   M-002. Keep TypeScript 6.0.3 while M-001 still applies.
+3. Recheck documentation, run the shared pipeline in the new container, push,
+   and verify CI, the v0.5.6 release and checksum, and Pages.
+
 ## Progress
 
 - The second sandboxed mutation checkpoint reached 95.48% with zero

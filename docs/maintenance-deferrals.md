@@ -11,8 +11,8 @@
   advisory against the retained TypeScript pin.
 - **Options:** Keep the supported compiler and the existing lint gate, or
   defer the release until the analyzer supports TypeScript 7.
-- **Recheck 2026-12-10:** typescript-eslint 8.75.0 is still the latest
-  stable release and still requires TypeScript `>=4.8.4 <6.1.0`.
+- **Recheck 2026-12-10 and 2026-12-11:** typescript-eslint 8.75.0 is still
+  the latest stable release and still requires TypeScript `>=4.8.4 <6.1.0`.
 - **Recommendation:** Keep 6.0.3. Recheck at the next maintenance cycle or by
   2027-01-09, whichever comes first.
 - **Status:** Approved by the maintainer on 2026-12-10 for v0.5.5. Recheck at
@@ -31,5 +31,6 @@
   update the runner and let CI download browsers that the image lacks.
 - **Recommendation:** Keep 1.65.2. Update the package and image digest
   together once `v1.66.0-noble` is published.
-- **Status:** Approved by the maintainer on 2026-12-10 for v0.5.5. Recheck at
-  the next maintenance cycle.
+- **Status:** Resolved on 2026-12-11 in v0.5.6. The multi-architecture
+  `v1.66.0-noble` image is published, and CI now pins its digest together with
+  @playwright/test 1.66.0.
