@@ -15,8 +15,8 @@
   the latest stable release and still requires TypeScript `>=4.8.4 <6.1.0`.
 - **Recommendation:** Keep 6.0.3. Recheck at the next maintenance cycle or by
   2027-01-09, whichever comes first.
-- **Status:** Approved by the maintainer on 2026-12-10 for v0.5.5. Recheck at
-  the next maintenance cycle.
+- **Status:** Approved by the maintainer on 2026-12-10 for v0.5.5 and on
+  2026-12-11 for v0.5.6. Recheck at the next maintenance cycle.
 
 ## M-002 · Playwright 1.66 container image
 
